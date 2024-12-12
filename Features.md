@@ -53,3 +53,14 @@
 - Two-factor authentication for all users.
 - Role-based access controls.
 - Backup and recovery options.
+
+---
+
+## 🛠️ Tech Stack  
+- **Frontend**: HTML, CSS, JavaScript, Bootstrap  
+- **Backend**: PHP (or Laravel Framework for advanced integration)  
+- **Database**: MySQL  
+- **PDF Generation**: DomPDF  
+- **API Integration**: LinkedIn API  
+
+---
