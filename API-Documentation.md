@@ -42,3 +42,7 @@
   }
 ]
 ```
+
+### **Authentication**
+- **Bearer Token**: Use a JWT token in the header for authentication.
+- **Example**: Authorization: Bearer <token>
