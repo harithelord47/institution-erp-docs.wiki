@@ -1,14 +1,24 @@
-# ERP Management System
+# Introduction
 
-## Introduction
+## Overview
+The **ERP Management System** is a comprehensive tool designed to streamline administrative, academic, and operational tasks in an institution. It integrates various functions such as user management, academic record tracking, certificate management, reporting, venue booking, and security into a single platform. This system is aimed at improving efficiency and reducing manual processes for administrators, faculty, and students.
 
-The **Enterprise Resource Planning (ERP) Management System** is a comprehensive solution designed to streamline business operations across various departments such as finance, human resources, inventory, procurement, and sales. This system integrates core business processes into a unified platform, providing real-time data and insights for better decision-making and efficiency.
+## Objective
+The goal of this ERP system is to provide a seamless experience for users by automating repetitive tasks, centralizing data, and offering real-time insights. The system is designed to:
+- Facilitate academic management and record keeping.
+- Simplify user role management and access control.
+- Streamline event, certificate, and venue management.
+- Offer actionable insights through reporting and analytics.
 
-Key Features:
-- **Centralized Database**: Consolidates all organizational data into one source, improving data accuracy and accessibility.
-- **Modular Design**: Supports various business functions including accounting, inventory management, procurement, and customer relations.
-- **User-Friendly Interface**: Ensures ease of use for employees across departments, reducing the need for extensive training.
-- **Real-time Reporting**: Provides instant access to critical business metrics and financial data.
-- **Customization**: Tailored to the unique needs of your business with scalable options for growth.
+## Target Audience
+- **Administrators**: Manage departments, faculty, students, roles, and access controls.
+- **Faculty**: Upload certificates, manage class records, and track student performance.
+- **Students**: Upload certificates, access placement information, and integrate LinkedIn profiles.
 
-The ERP system simplifies complex processes, reduces operational costs, and enhances productivity, making it an essential tool for modern enterprises.
+## Technologies Used
+- **PHP** (Version 8.0+)
+- **Laravel** (Backend Framework)
+- **MySQL** (Database)
+- **Node.js** (For frontend dependencies)
+- **Vue.js** (Frontend Framework)
+- **Composer** (Dependency Management)
