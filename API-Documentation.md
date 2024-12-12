@@ -11,6 +11,7 @@
   "email": "john.doe@example.com",
   "role": "faculty"
 }
+```
 
 - **Response**:
 ```json
@@ -20,6 +21,7 @@
   "email": "john.doe@example.com",
   "role": "faculty"
 }
+```
 
 ### 2. **GET /courses**
 - **Description**: Fetch all courses.
@@ -39,3 +41,4 @@
     "faculty": "Dr. Johnson"
   }
 ]
+```
